@@ -4,3 +4,7 @@
 img[data-full-img] {
   cursor: pointer;
 }
+#lightbox {
+    padding: 0;
+    border: none;
+}
