@@ -19,7 +19,7 @@ img[data-full-img] {
   }
 }
 dialog#lightbox::backdrop {
-    background-color: rgba(139, 69, 19, 0.4);
+    background-color: rgba(139, 69, 19, 0.6);
   animation: fade 3s;
 }
 @keyframes fade {
@@ -28,5 +28,3 @@ dialog#lightbox::backdrop {
   }
 }
 
-#lightbox img {
-}
